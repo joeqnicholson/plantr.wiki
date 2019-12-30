@@ -4,9 +4,9 @@
 | --------------- |:---------:| -------------------------------- |
 | id              | integer   | null:false, unique:true, indexed |
 | username        | string    | null:false, unique:true          |
+| email           | string    | null:false, unique:true          |
 | hardiness_zone  | integer   | determined by user-input location|
 | password_digest | string    | null:false, unique:true          |
-| session_token   | string    | null:false, unique:true          |
 | timestamps      | datetime  | null:false                       |
 ----------
 ## plants
