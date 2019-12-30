@@ -18,6 +18,7 @@
 | soil            | text      | null:false                       |
 | light           | text      | null:false                       |
 | frequency       | integer   | null:false; frequency of watering|
+| water info      | text      | null:false;                      |
 | tips            | text      |                                  |
 | timestamps      | datetime  | null:false                       |
 ## owned_plants
