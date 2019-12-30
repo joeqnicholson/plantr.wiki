@@ -14,7 +14,6 @@
 | --------------- |:---------:| -------------------------------- |
 | id              | integer   | null:false, unique:true, indexed |
 | name            | string    | null:false, unique:true          |
-| nickname        | string    | null:false, unique:true          |
 | latin name      | string    | null:false, unique:true          |
 | soil            | text      | null:false                       |
 | light           | text      | null:false                       |
@@ -28,5 +27,6 @@
 | id              | integer   | null:false, unique:true, indexed |
 | user_id         | integer   | null:false, unique:true, indexed |
 | plant_id        | integer   | null:false, unique:true, indexed |
+| nickname        | integer   | null:false, unique:true, indexed |
 ## Future Development:
 * Followed Plants
