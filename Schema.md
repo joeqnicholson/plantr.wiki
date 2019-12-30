@@ -17,7 +17,6 @@
 | latin name      | string    | null:false, unique:true          |
 | soil            | text      | null:false                       |
 | light           | text      | null:false                       |
-| water           | integer   | null:false; volume of water      |
 | frequency       | integer   | null:false; frequency of watering|
 | tips            | text      |                                  |
 | timestamps      | datetime  | null:false                       |
