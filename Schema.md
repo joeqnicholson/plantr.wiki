@@ -1,0 +1,32 @@
+# Schema
+## users
+| column_name     | data type | additional info                  |
+| --------------- |:---------:| -------------------------------- |
+| id              | integer   | null:false, unique:true, indexed |
+| username        | string    | null:false, unique:true          |
+| hardiness_zone  | integer   | determined by user-input location|
+| password_digest | string    | null:false, unique:true          |
+| session_token   | string    | null:false, unique:true          |
+| timestamps      | datetime  | null:false                       |
+----------
+## plants
+| column_name     | data type | additional info                  |
+| --------------- |:---------:| -------------------------------- |
+| id              | integer   | null:false, unique:true, indexed |
+| name            | string    | null:false, unique:true          |
+| nickname        | string    | null:false, unique:true          |
+| latin name      | string    | null:false, unique:true          |
+| soil            | text      | null:false                       |
+| light           | text      | null:false                       |
+| water           | integer   | null:false; volume of water      |
+| frequency       | integer   | null:false; frequency of watering|
+| tips            | text      |                                  |
+| timestamps      | datetime  | null:false                       |
+## owned_plants
+| column_name     | data type | additional info                  |
+| --------------- |:---------:| -------------------------------- |
+| id              | integer   | null:false, unique:true, indexed |
+| user_id         | integer   | null:false, unique:true, indexed |
+| plant_id        | integer   | null:false, unique:true, indexed |
+## Future Development:
+* Followed Plants
