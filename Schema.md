@@ -14,7 +14,7 @@
 | --------------- |:---------:| -------------------------------- |
 | id              | integer   | null:false, unique:true, indexed |
 | name            | string    | null:false, unique:true          |
-| latin name      | string    | null:false, unique:true          |
+| latin_name      | string    | null:false, unique:true          |
 | soil            | text      | null:false                       |
 | light           | text      | null:false                       |
 | frequency       | integer   | null:false; frequency of watering|
