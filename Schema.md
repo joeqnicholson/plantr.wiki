@@ -30,3 +30,4 @@
 | nickname        | integer   | null:false, unique:true, indexed |
 ## Future Development:
 * Followed Plants
+* Last watered (in owned plants)
