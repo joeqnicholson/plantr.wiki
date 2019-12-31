@@ -20,6 +20,7 @@
 | frequency       | integer   | null:false; frequency of watering|
 | water           | text      | null:false;                      |
 | misc            | text      |                                  |
+| imgUrl          | text      |                                  |
 | timestamps      | datetime  | null:false                       |
 ## owned_plants
 | column_name     | data type | additional info                  |
