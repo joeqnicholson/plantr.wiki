@@ -37,13 +37,33 @@
       7: {
         id: 7,
         userId: 35,
-        plantId: 1,
+        plant:
+          {
+             id: 1,
+             name: "Snake Plant",
+             latinName: "Sansevieria trifasciata",
+             soil: "Soil description",
+             light: "Indirect",
+             water: 75,
+             frequency: 1,
+             tips: "Some tips for plant care"
+          },
         nickname: "Lucy"
       },
      12: {
        id: 12
        userId: 35,
-       plantId: 2,
+       plant:
+          {
+            id: 2,
+            name: "Imaginary Plant",
+            latinName: "Lorem ipsum plantum",
+            soil: "Soil description",
+            light: "Indirect",
+            water: 200,
+            frequency: 4,
+            tips: "Some tips for plant care"
+          },
        nickname: "Jimbo"
      }
     }
