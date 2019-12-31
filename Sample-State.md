@@ -52,7 +52,8 @@
     modal: "login"
   },
   errors: {
-    session: ["Sorry, invalid username or password!"]
+    session: ["Sorry, invalid username or password!"],
+    ownedPlants: ["You can't add this plant!"]
   },
   session: {
     isAuthenticated: true,
