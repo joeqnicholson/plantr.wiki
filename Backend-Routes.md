@@ -11,3 +11,4 @@
 
 ### Owned Plants
 * `GET /ownedPlants/:userId` returns array of owned plants
+* `POST /ownedPlants/:userId` adds a plant to the user's garden
