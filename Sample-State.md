@@ -52,6 +52,7 @@
   },
   session: {
     isAuthenticated: true,
+    isSignedIn: true,
     userId: 35
   }
 }
