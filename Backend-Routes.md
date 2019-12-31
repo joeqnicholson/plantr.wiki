@@ -10,4 +10,4 @@
 * `GET /plants/:plantId` returns single plant info
 
 ### Owned Plants
-* `GET /:userId` returns array of owned plants
+* `GET /ownedPlants/:userId` returns array of owned plants
