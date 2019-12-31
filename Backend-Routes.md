@@ -1,0 +1,10 @@
+## API Endpoints
+
+### Users
+* `GET /users/current` returns logged in user id, username, email
+* `POST /users/register` sign up
+* `POST /users/login` log in
+
+### Plants
+* `GET /plants` returns array of plants
+* `GET /plants/:plantId` returns single plant info
