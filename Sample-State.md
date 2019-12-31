@@ -33,15 +33,17 @@
         tips: "Some tips for plant care"
       }
     },
-    gardens: {
-      35: {
+    ownedPlants: {
+      7: {
         userId: 35,
-        plantIds: [1, 2]
+        plantId: 1,
+        nickname: "Lucy"
       },
-      403: {
-        userId: 403,
-        plantIds: [2]
-      }
+     12: {
+       userId: 35,
+       plantId: 2,
+       nickname: "Jimbo"
+     }
     }
   },
   ui: {
