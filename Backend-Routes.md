@@ -8,3 +8,6 @@
 ### Plants
 * `GET /plants` returns array of plants
 * `GET /plants/:plantId` returns single plant info
+
+### Owned Plants
+* `GET /:userId` returns array of owned plants
