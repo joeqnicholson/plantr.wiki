@@ -28,7 +28,7 @@
 | id              | integer   | null:false, unique:true, indexed |
 | userId         | integer   | null:false, unique:true, indexed |
 | plantId        | integer   | null:false, unique:true, indexed |
-| nickname        | integer   | null:false, unique:true, indexed |
+| nickname        | string   | null:false, unique:true, indexed |
 ## Future Development:
 * Followed Plants
 * Last watered (in owned plants)
