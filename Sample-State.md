@@ -52,7 +52,7 @@
     modal: "login"
   },
   errors: {
-    login: ["Sorry, invalid username or password!"]
+    session: ["Sorry, invalid username or password!"]
   },
   session: {
     isAuthenticated: true,
