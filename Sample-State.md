@@ -35,11 +35,13 @@
     },
     ownedPlants: {
       7: {
+        id: 7,
         userId: 35,
         plantId: 1,
         nickname: "Lucy"
       },
      12: {
+       id: 12
        userId: 35,
        plantId: 2,
        nickname: "Jimbo"
