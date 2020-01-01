@@ -12,3 +12,5 @@
 ### Owned Plants
 * `GET /ownedPlants/:userId` returns array of owned plants
 * `POST /ownedPlants/:userId` adds a plant to the user's garden
+* `PATCH /ownedPlants/:userId/:plantId` updates the specified ownedPlant
+* `DELETE /ownedPlants/:userId/:plantId` deletes the specified ownedPlant
